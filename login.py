@@ -1,11 +1,11 @@
 import time
 from datetime import datetime, timedelta
 
-# Mock database using a dictionary (Username -> Password)
+
 USER_DATABASE = {
-    "admin": "SecurePass123",
-    "george": "Python2026",
-    "gedion": "CyberDev#1"
+    "admin": "Secureadmin123",
+    "Hero": "1my",
+    "gedion": "11111"
 }
 
 def login_system():
@@ -17,7 +17,7 @@ def login_system():
     print("=== System Authentication ===")
 
     while True:
-        # Check if user is currently locked out
+        
         if lockout_until:
             now = datetime.now()
             if now < lockout_until:
@@ -28,16 +28,16 @@ def login_system():
                 time.sleep(1)
                 continue
             else:
-                # Cooldown period expired; reset attempt tracker
+                
                 print("\n[*] Lockout period has expired. You may attempt to log in again.")
                 lockout_until = None
                 failed_attempts = 0
 
-        # Prompt for user input
+        
         username = input("\nEnter Username: ").strip()
         password = input("Enter Password: ").strip()
 
-        # Validate credentials
+    
         if username in USER_DATABASE and USER_DATABASE[username] == password:
             print(f"\n[+] Login Successful! Welcome, {username}.")
             break
