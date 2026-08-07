@@ -1,4 +1,38 @@
-# Python Security Scripts
-This repository contains two Python security simulations:
-1. **bruteforce.py**: Simulates a 4-digit PIN brute-force attack measuring attempts and elapsed time.
-2. **login.py**: A continuous authentication system featuring dictionary-backed credentials, failed attempt tracking, and a 1-minute datetime account lockout.
+# Python Programming Fundamentals Tasks
+
+**Language:** Python 3  
+
+---
+
+##  Project Overview
+
+This repository contains Python programs developed for the Programming Fundamentals assignment.
+
+---
+
+##  File Descriptions
+
+### 1. `bruteforcing.py` — PIN Brute-Force Simulation
+Simulates a 4-digit PIN brute-force attack on a mock target.
+- **Key Features:**
+  - Iterates through all combinations from `0000` to `9999`.
+  - Formats numbers using zero-padded string formatting (`04d`).
+  - Tracks the exact number of attempts.
+  - Measures execution time using Python's `time` module.
+
+### 2. `login.py` — Secure Authentication System
+Implements a user login system with temporary account lockout mechanics.
+- **Key Features:**
+  - Stores credentials using dictionary structures.
+  - Continuously prompts for input via a `while` loop.
+  - Tracks consecutive failed attempts.
+  - Locks out access for 60 seconds after 5 failed attempts using the `datetime` module.
+
+---
+
+## How to Run
+
+ **Run the Brute-Force and login Simulator:**
+   ```bash
+   python bruteforcing.py
+   python login.py
