@@ -5,7 +5,7 @@ def brute_force_pin(secret_pin: str):
     Simulates a brute-force attack on a 4-digit PIN (0000 - 9999).
     Prints each attempt, total attempts, and total elapsed time.
     """
-    # Pad secret PIN to ensure valid comparison
+    
     secret_pin = str(secret_pin).zfill(4)
     
     attempts = 0
@@ -15,7 +15,7 @@ def brute_force_pin(secret_pin: str):
     print("-" * 40)
     
     for number in range(10000):
-        # Format number as a 4-digit string with leading zeros
+        
         current_attempt = f"{number:04d}"
         attempts += 1
         
@@ -36,6 +36,6 @@ def brute_force_pin(secret_pin: str):
     return None
 
 if __name__ == "__main__":
-    # Predefined secret PIN (Change this to test different values)
+
     SECRET_PIN = "0842"
     brute_force_pin(SECRET_PIN)
